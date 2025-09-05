@@ -1,0 +1,45 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "cd frontend && yarn build",
+  "outputDirectory": "frontend/dist",
+  "framework": "vite",
+  "installCommand": "cd frontend && yarn install",
+  "devCommand": "cd frontend && yarn dev",
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "https://api.yourdomain.com/api/$1"
+    },
+    {
+      "source": "/login",
+      "destination": "https://api.yourdomain.com/login"
+    },
+    {
+      "source": "/logout",
+      "destination": "https://api.yourdomain.com/logout"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-XSS-Protection",
+          "value": "1; mode=block"
+        }
+      ]
+    }
+  ]
+}

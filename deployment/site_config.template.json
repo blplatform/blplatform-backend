@@ -1,0 +1,26 @@
+{
+  "db_name": "YOUR_DATABASE_NAME",
+  "db_password": "YOUR_DATABASE_PASSWORD", 
+  "db_host": "YOUR_DATABASE_HOST",
+  "db_port": 3306,
+  "encryption_key": "GENERATE_RANDOM_KEY_HERE",
+  "host_name": "https://api.yourdomain.com",
+  "allow_cors": "app.yourdomain.com,yourdomain.com",
+  "cors_allowed_origins": [
+    "https://app.yourdomain.com",
+    "https://yourdomain.com"
+  ],
+  "redis_cache": "redis://127.0.0.1:6379/1",
+  "redis_queue": "redis://127.0.0.1:6379/2",
+  "redis_socketio": "redis://127.0.0.1:6379/3",
+  "mail_server": "smtp.gmail.com",
+  "mail_port": 587,
+  "use_tls": 1,
+  "mail_login": "your-email@gmail.com",
+  "mail_password": "your-app-password",
+  "auto_email_id": "your-email@gmail.com",
+  "always_use_account_email_id_as_sender": 1,
+  "developer_mode": 0,
+  "server_script_enabled": 1,
+  "disable_website_cache": 0
+}
